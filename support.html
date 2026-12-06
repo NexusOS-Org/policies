@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Support — Tally</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F2F2F7;
+      --card: #FFFFFF;
+      --text: #1C1C1E;
+      --muted: #636366;
+      --accent: #5856D6;
+      --border: rgba(60, 60, 67, 0.14);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1C1C1E;
+        --text: #F2F2F7;
+        --muted: #AEAEB2;
+        --accent: #7A78FF;
+        --border: rgba(235, 235, 245, 0.16);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 32px 20px 64px;
+    }
+    main { max-width: 680px; margin: 0 auto; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .back { font-size: 15px; display: inline-block; margin-bottom: 16px; }
+    h1 { font-size: 32px; margin: 0 0 6px; letter-spacing: -0.02em; }
+    .sub { color: var(--muted); font-size: 15px; margin: 0 0 24px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    h2 { font-size: 18px; margin: 0 0 8px; }
+    p { margin: 0; color: var(--muted); font-size: 15px; }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="./index.html">&lsaquo; Tally</a>
+    <h1>Support</h1>
+    <p class="sub">Need help with Tally? Check the quick answers below or reach out by email.</p>
+
+    <div class="card">
+      <h2>Contact Support</h2>
+      <p>Email <a href="mailto:hashimcpro@gmail.com">hashimcpro@gmail.com</a> and include your iPhone model and iOS version so we can help quickly.</p>
+    </div>
+
+    <div class="card">
+      <h2>Where is my data stored?</h2>
+      <p>All of your data is stored locally on your iPhone. Tally has no servers or accounts. You can turn on optional private backups to your own Apple iCloud Drive in <strong>Settings &rarr; iCloud Backup</strong>, or export a spreadsheet anytime via <strong>Settings &rarr; Export CSV</strong>.</p>
+    </div>
+
+    <div class="card">
+      <h2>How does receipt scanning work?</h2>
+      <p>Tap the scan icon when adding a transaction to scan a paper receipt with your camera or pick photos from your library. All text recognition and categorization runs 100% on-device with zero internet connection required.</p>
+    </div>
+
+    <div class="card">
+      <h2>How do I delete all my data?</h2>
+      <p>Open <strong>Settings &rarr; Delete All Data</strong> to permanently erase all local transactions, recurring schedules, and receipt photos. If you enabled iCloud Backup, you can also delete your iCloud backup file from <strong>Settings &rarr; iCloud Backup</strong>.</p>
+    </div>
+  </main>
+</body>
+</html>
