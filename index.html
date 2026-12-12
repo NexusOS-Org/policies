@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Policies — All Apps</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F2F2F7;
+      --card: #FFFFFF;
+      --text: #1C1C1E;
+      --muted: #636366;
+      --accent: #5856D6;
+      --border: rgba(60, 60, 67, 0.14);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1C1C1E;
+        --text: #F2F2F7;
+        --muted: #AEAEB2;
+        --accent: #7A78FF;
+        --border: rgba(235, 235, 245, 0.16);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px 64px;
+    }
+    main { max-width: 680px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 600;
+      font-size: 13px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 34px; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .lead { color: var(--muted); font-size: 17px; margin: 0 0 28px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+    }
+    a.row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 20px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid var(--border);
+    }
+    a.row:last-child { border-bottom: none; }
+    a.row:hover { opacity: 0.8; }
+    .chevron { color: var(--accent); font-weight: 600; }
+    footer { margin-top: 28px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Policies</h1>
+    <p class="lead">Privacy policies, terms of use and support for each of our apps. Pick an app below.</p>
+
+    <div class="card">
+      <a class="row" href="./Tally/index.html">
+        <span><strong>Tally</strong><br><small style="color:var(--muted)">Offline expense tracker</small></span>
+        <span class="chevron">&rsaquo;</span>
+      </a>
+      <a class="row" href="./Seedscape/index.html">
+        <span><strong>Seedscape</strong><br><small style="color:var(--muted)">Seed map in 3D</small></span>
+        <span class="chevron">&rsaquo;</span>
+      </a>
+      <a class="row" href="./Prescience/index.html">
+        <span><strong>Prescience</strong><br><small style="color:var(--muted)">Capture, prioritize, ship</small></span>
+        <span class="chevron">&rsaquo;</span>
+      </a>
+    </div>
+
+    <footer>&copy; 2026. Questions? <a href="mailto:hashimcpro@gmail.com">hashimcpro@gmail.com</a></footer>
+  </main>
+</body>
+</html>
