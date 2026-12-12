@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prescience — Capture, Prioritize, Ship</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #F2F2F7;
+      --card: #FFFFFF;
+      --text: #1C1C1E;
+      --muted: #636366;
+      --accent: #5856D6;
+      --border: rgba(60, 60, 67, 0.14);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #000000;
+        --card: #1C1C1E;
+        --text: #F2F2F7;
+        --muted: #AEAEB2;
+        --accent: #7A78FF;
+        --border: rgba(235, 235, 245, 0.16);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px 64px;
+    }
+    main { max-width: 680px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      background: var(--accent);
+      color: #fff;
+      font-weight: 600;
+      font-size: 13px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 34px; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .lead { color: var(--muted); font-size: 17px; margin: 0 0 28px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+    }
+    a.row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 20px;
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid var(--border);
+    }
+    a.row:last-child { border-bottom: none; }
+    a.row:hover { opacity: 0.8; }
+    .chevron { color: var(--accent); font-weight: 600; }
+    footer { margin-top: 28px; color: var(--muted); font-size: 13px; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">No Ads, No Tracking</span>
+    <h1>Prescience</h1>
+    <p class="lead">Capture ideas, prioritize work, and ship with your team. Sign in with Apple, and delete your account anytime.</p>
+
+    <div class="card">
+      <a class="row" href="./privacy.html">
+        <span>Privacy Policy</span>
+        <span class="chevron">&rsaquo;</span>
+      </a>
+      <a class="row" href="./terms.html">
+        <span>Terms of Use</span>
+        <span class="chevron">&rsaquo;</span>
+      </a>
+      <a class="row" href="./support.html">
+        <span>Support \&amp; FAQ</span>
+        <span class="chevron">&rsaquo;</span>
+      </a>
+    </div>
+
+    <footer>&copy; 2026 Prescience. We never sell your data.</footer>
+  </main>
+</body>
+</html>
